@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="section narrow">
+  <p class="eyebrow">Administration</p>
+  <h1>Manage Posts</h1>
+  <p class="lead">포스트를 작성, 수정, 삭제할 수 있습니다.</p>
+  
+  <div style="margin-top: 1.5rem;">
+    <a class="button" href="{{ url_for('admin_create') }}">+ New Post</a>
+  </div>
+</section>
+
+<section class="section">
+  {% if posts %}
+    <div class="admin-table">
+      <div class="table-header">
+        <div class="col-title">Title</div>
+        <div class="col-date">Date</div>
+        <div class="col-tags">Tags</div>
+        <div class="col-actions">Actions</div>
+      </div>
+      {% for post in posts %}
+        <div class="table-row">
+          <div class="col-title">
+            <a href="{{ url_for('post_detail', slug=post.slug) }}">{{ post.title }}</a>
+          </div>
+          <div class="col-date">{{ post.date }}</div>
+          <div class="col-tags">
+            <span class="tag-mini">{{ post.tags | length }} tags</span>
+          </div>
+          <div class="col-actions">
+            <a class="action-link" href="{{ url_for('admin_edit', slug=post.slug) }}">Edit</a>
+            <form method="post" action="{{ url_for('admin_delete', slug=post.slug) }}" style="display: inline;" onsubmit="return confirm('정말 삭제하시겠습니까?')">
+              <button class="action-link action-delete" type="submit">Delete</button>
+            </form>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="empty-state">
+      아직 포스트가 없습니다. <a href="{{ url_for('admin_create') }}">새 포스트를 작성</a>하세요.
+    </div>
+  {% endif %}
+</section>
+{% endblock %}

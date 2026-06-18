@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">{{ site.subtitle }}</p>
+    <h1>{{ hero.headline }}</h1>
+    <p class="lead">{{ hero.text }}</p>
+    <div class="hero-actions">
+      <a class="button" href="{{ url_for('about') }}">프로젝트 소개</a>
+      <a class="button button-secondary" href="{{ url_for('search') }}">글 검색</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-card">
+        <strong>{{ posts|length }}</strong>
+        <span>Posts</span>
+      </div>
+      <div class="stat-card">
+        <strong>{{ all_tags|length }}</strong>
+        <span>Tags</span>
+      </div>
+      <div class="stat-card">
+        <strong>Markdown</strong>
+        <span>Content</span>
+      </div>
+    </div>
+  </div>
+  <aside class="hero-panel">
+    <p class="eyebrow">Featured</p>
+    {% if posts %}
+      <h2>{{ posts[0].title }}</h2>
+      <p>{{ posts[0].summary }}</p>
+      <a class="panel-link" href="{{ url_for('post_detail', slug=posts[0].slug) }}">Read the latest post →</a>
+    {% else %}
+      <p>포스트를 추가하면 이 영역에 최신 글이 노출됩니다.</p>
+    {% endif %}
+  </aside>
+</section>
+
+<section class="section">
+  <div class="section-heading">
+    <h2>Latest Posts</h2>
+    <p>Markdown 파일을 추가하면 자동으로 목록에 반영됩니다.</p>
+  </div>
+  <div class="post-grid">
+    {% for post in posts %}
+      <article class="post-card">
+        <p class="post-meta">{{ post.date }}</p>
+        <h3><a href="{{ url_for('post_detail', slug=post.slug) }}">{{ post.title }}</a></h3>
+        <p>{{ post.summary }}</p>
+        <div class="tag-list">
+          {% for tag in post.tags %}
+            <span>#{{ tag }}</span>
+          {% endfor %}
+        </div>
+      </article>
+    {% else %}
+      <p>아직 글이 없습니다. content/posts에 Markdown 파일을 추가하세요.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

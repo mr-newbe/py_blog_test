@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="로컬에서 자유롭게 커스텀하고 GitHub Pages로 내보낼 수 있는 블로그">
+    <title>Search · My Python Blog</title>
+    <meta name="theme-color" content="#7c3aed">
+    <link rel="stylesheet" href="static/css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-block">
+          <a class="brand" href="index.html">My Python Blog</a>
+          <p class="subtitle">Flask와 Jinja2로 만든 가벼운 블로그</p>
+        </div>
+        <nav class="site-nav">
+          <a class="nav-link " href="index.html">Home</a>
+          <a class="nav-link " href="about.html">About</a>
+          <a class="nav-link " href="tags.html">Tags</a>
+          <a class="nav-link is-active" href="search.html">Search</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <div class="layout-wrapper">
+        <div class="main-article">
+          
+<section class="section narrow">
+  <p class="eyebrow">Discovery</p>
+  <h1>Search</h1>
+  <form class="search-form" action="/search" method="get">
+    <input type="search" name="q" value="" placeholder="제목, 요약, 태그 검색">
+    <button class="button" type="submit">검색</button>
+  </form>
+
+  
+</section>
+
+        </div>
+        <aside class="sidebar">
+          <div class="sidebar-card">
+            <div class="profile-section">
+              <img class="profile-avatar" src="https://api.dicebear.com/7.x/pixel-art/svg?seed=custom-blog" alt="개발자 이름">
+              <h3 class="profile-name">개발자 이름</h3>
+              <p class="profile-role">Python Developer · Full Stack</p>
+              <p class="profile-bio">Flask와 Jinja2로 웹을 만드는 것을 좋아합니다.</p>
+            </div>
+            
+            <div class="social-links">
+              
+                <a class="social-link" href="https://github.com" title="GitHub">
+                  <span class="icon-label">GitHub</span>
+                </a>
+              
+                <a class="social-link" href="mailto:hello@example.com" title="Email">
+                  <span class="icon-label">Email</span>
+                </a>
+              
+            </div>
+            
+          </div>
+          <div class="sidebar-card">
+            <h4 class="sidebar-title">Quick Stats</h4>
+            <div class="stats-mini">
+              <div class="stat-mini-item">
+                <span class="stat-label">Posts</span>
+                <strong>2</strong>
+              </div>
+              <div class="stat-mini-item">
+                <span class="stat-label">Tags</span>
+                <strong>6</strong>
+              </div>
+            </div>
+          </div>
+          <div class="sidebar-card">
+            <h4 class="sidebar-title">Recent Tags</h4>
+            <div class="sidebar-tags">
+              
+                
+                  <a class="tag-mini" href="/search?q=config">#config</a>
+                
+              
+                
+                  <a class="tag-mini" href="/search?q=custom">#custom</a>
+                
+              
+                
+                  <a class="tag-mini" href="/search?q=flask">#flask</a>
+                
+              
+                
+                  <a class="tag-mini" href="/search?q=jinja2">#jinja2</a>
+                
+              
+                
+                  <a class="tag-mini" href="/search?q=markdown">#markdown</a>
+                
+              
+                
+                  <a class="tag-mini" href="/search?q=theme">#theme</a>
+                
+              
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Built with Flask + Jinja2 · GitHub Pages export ready · <span data-current-year></span></p>
+      </div>
+    </footer>
+
+    <script src="static/js/main.js"></script>
+  </body>
+</html>

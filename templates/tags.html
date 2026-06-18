@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="section">
+  <p class="eyebrow">Browse</p>
+  <div class="section-heading">
+    <h1>Tags</h1>
+    <p>태그별로 글을 묶어 확인할 수 있습니다.</p>
+  </div>
+  <div class="tag-cloud">
+    {% for tag, items in tag_index.items() %}
+      <a class="tag-pill" href="{{ url_for('search', q=tag) }}">#{{ tag }} <span>{{ items|length }}</span></a>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

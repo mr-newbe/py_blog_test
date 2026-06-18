@@ -1,0 +1,32 @@
+{
+  "title": "My Python Blog",
+  "subtitle": "Flask와 Jinja2로 만든 가벼운 블로그",
+  "description": "로컬에서 자유롭게 커스텀하고 GitHub Pages로 내보낼 수 있는 블로그",
+  "accent_color": "#7c3aed",
+  "hero": {
+    "headline": "개발 기록과 아이디어를 정리하는 공간",
+    "text": "Markdown 포스트를 추가하면 로컬 블로그와 정적 HTML 내보내기가 동시에 갱신됩니다."
+  },
+  "about": {
+    "title": "About this blog",
+    "body": "이 블로그는 Flask, Jinja2, Markdown 기반으로 구성된 예제입니다."
+  },
+  "profile": {
+    "name": "개발자 이름",
+    "role": "Python Developer · Full Stack",
+    "bio": "Flask와 Jinja2로 웹을 만드는 것을 좋아합니다.",
+    "avatar": "https://api.dicebear.com/7.x/pixel-art/svg?seed=custom-blog",
+    "social": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com",
+        "icon": "github"
+      },
+      {
+        "name": "Email",
+        "url": "mailto:hello@example.com",
+        "icon": "mail"
+      }
+    ]
+  }
+}
