@@ -1,6 +1,6 @@
 # Flask Blog + GitHub Pages Export
 
-로컬에서는 Flask로 실행하고, 배포용으로는 정적 HTML을 `docs/`에 생성할 수 있는 블로그 예제입니다.
+sdafasfasfasfdasfafasdfaf
 
 ## 기능
 - Flask + Jinja2 템플릿 기반

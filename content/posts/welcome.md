@@ -1,8 +1,8 @@
 ---
-title: Welcome to the blog
+title: Welcomㅇㄴㅁㄹㅁlog
 slug: welcome
 date: 2026-06-05
-summary: Flask 기반 블로그의 첫 번째 포스트입니다.
+summary: Flask 멘토링 시작합니다.
 tags: flask, jinja2, markdown
 ---
 
